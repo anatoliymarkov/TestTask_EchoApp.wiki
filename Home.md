@@ -14,7 +14,7 @@ In order to compile and run the EchoApp:
 - the Poco library must be installed: sudo apt-get install libpoco-dev
 - gcc compiler and make must be installed: sudo apt install build-essential
 
-For telnet application to connect without issues, install telnet service: sudo apth-get install telnetd.
+For telnet application to connect without issues, install telnet service: sudo apt-get install telnetd.
 To check that telnet service is running: sudo systemctl status inetd
 
 
